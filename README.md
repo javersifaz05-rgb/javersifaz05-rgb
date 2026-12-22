@@ -31,7 +31,7 @@ Details and current status are on my [portfolio](https://javersifaz05-rgb.github
 
 ## Tools
 
-| | |
+| Area | What I use |
 |---|---|
 | **Languages** | Python, C++, PHP, JavaScript |
 | **Machine learning** | PyTorch, TensorFlow, Keras, scikit-learn, OpenCV |
