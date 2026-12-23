@@ -7,7 +7,7 @@
   <a href="https://javersifaz05-rgb.github.io/"><img src="https://img.shields.io/badge/Portfolio-0f8a72?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/md-jahidul-islam-027675305"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://orcid.org/0009-0005-4579-8620"><img src="https://img.shields.io/badge/ORCID-5b7f1c?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="https://www.kaggle.com/ifazbro"><img src="https://img.shields.io/badge/Kaggle-0b6e99?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://www.kaggle.com/jahidulbro"><img src="https://img.shields.io/badge/Kaggle-0b6e99?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
   <a href="mailto:mdjahidulislamifaz2022@gmail.com"><img src="https://img.shields.io/badge/Email-48615b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
